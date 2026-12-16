@@ -120,17 +120,17 @@ The Android application connects to the existing Tomcat-hosted web application. 
 
 ### Android App Screenshots
 
-| Screenshot 1 | Screenshot 2 |
-|---|---|
-| ![Screenshot 1](screenshots/Screenshot%202026-12-16%20220310.png) | ![Screenshot 2](screenshots/Screenshot%202026-12-16%20220357.png) |
+![Screenshot 1](screenshots/Screenshot%202026-12-16%20220310.png)
 
-| Screenshot 3 | Screenshot 4 |
-|---|---|
-| ![Screenshot 3](screenshots/Screenshot%202026-12-16%20220411.png) | ![Screenshot 4](screenshots/Screenshot%202026-12-16%20220432.png) |
+![Screenshot 2](screenshots/Screenshot%202026-12-16%20220357.png)
 
-| Screenshot 5 | Screenshot 6 |
-|---|---|
-| ![Screenshot 5](screenshots/Screenshot%202026-12-16%20220456.png) | ![Screenshot 6](screenshots/Screenshot%202026-12-16%20220514.png) |
+![Screenshot 3](screenshots/Screenshot%202026-12-16%20220411.png)
+
+![Screenshot 4](screenshots/Screenshot%202026-12-16%20220432.png)
+
+![Screenshot 5](screenshots/Screenshot%202026-12-16%20220456.png)
+
+![Screenshot 6](screenshots/Screenshot%202026-12-16%20220514.png)
 
 ![Screenshot 7](screenshots/Screenshot%202026-12-16%20220529.png)
 

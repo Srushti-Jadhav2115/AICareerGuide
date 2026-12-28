@@ -340,15 +340,33 @@ http://10.0.2.2:8080/B46-77/index.jsp
 
 The following screenshots demonstrate the main interfaces and features of NextHorizon.
 
-| Application Interface | Preview |
-|---|---|
-| Career Guidance Interface | ![Career Guidance](screenshots/Screenshot%202026-12-16%20220310.png) |
-| Career Assessment | ![Career Assessment](screenshots/Screenshot%202026-12-16%20220357.png) |
-| Career Recommendations | ![Career Recommendations](screenshots/Screenshot%202026-12-16%20220411.png) |
-| Learning Resources | ![Learning Resources](screenshots/Screenshot%202026-12-16%20220432.png) |
-| Profile Analysis | ![Profile Analysis](screenshots/Screenshot%202026-12-16%20220456.png) |
-| Job Readiness Analysis | ![Job Readiness](screenshots/Screenshot%202026-12-16%20220514.png) |
-| Job Recommendations | ![Job Recommendations](screenshots/Screenshot%202026-12-16%20220529.png) |
+**1. Career Guidance**
+
+![Career Guidance](screenshots/Screenshot%202026-12-16%20220310.png)
+
+**2. Career Assessment**
+
+![Career Assessment](screenshots/Screenshot%202026-12-16%20220357.png)
+
+**3. Career Recommendations**
+
+![Career Recommendations](screenshots/Screenshot%202026-12-16%20220411.png)
+
+**4. Learning Resources**
+
+![Learning Resources](screenshots/Screenshot%202026-12-16%20220432.png)
+
+**5. Profile Analysis**
+
+![Profile Analysis](screenshots/Screenshot%202026-12-16%20220456.png)
+
+**6. Job Readiness Analysis**
+
+![Job Readiness](screenshots/Screenshot%202026-12-16%20220514.png)
+
+**7. Job Recommendations**
+
+![Job Recommendations](screenshots/Screenshot%202026-12-16%20220529.png)
 
 ## 11. Security and Privacy
 

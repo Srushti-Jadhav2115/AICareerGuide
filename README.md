@@ -1,398 +1,407 @@
- <div align="center">
+# NextHorizon – Career Guidance and Job Recommendation Platform
 
-# NextHorizon
-
-### Career Guidance and Job Recommendation Platform
-
-**An integrated platform for career exploration, skill development, profile evaluation, and job discovery.**
-
-<p>
-<img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk" />
-<img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-blue" />
-<img src="https://img.shields.io/badge/Backend-JSP%20%7C%20Servlets-green" />
-<img src="https://img.shields.io/badge/Database-MySQL-blue?logo=mysql" />
-<img src="https://img.shields.io/badge/Platform-Web%20%7C%20Android-purple" />
+<p align="center">
+  <strong>Empowering students and professionals with AI-driven career guidance and job recommendations.</strong>
 </p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Backend-orange" alt="Java">
+  <img src="https://img.shields.io/badge/JSP%20%26%20Servlets-Web%20Technology-blue" alt="JSP and Servlets">
+  <img src="https://img.shields.io/badge/MySQL-Database-blue" alt="MySQL">
+  <img src="https://img.shields.io/badge/Apache%20Tomcat-9-yellow" alt="Apache Tomcat">
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini%20%7C%20OpenRouter-purple" alt="AI">
+  <img src="https://img.shields.io/badge/Android-WebView-green" alt="Android">
+</p>
 
 ---
 
-## 1. Overview
+## 1. Project Overview
 
-NextHorizon is a web-based career guidance and job recommendation platform designed to help students and job seekers make informed career decisions and prepare for employment opportunities.
+**NextHorizon** is an AI-powered career guidance and job recommendation platform designed to help students and job seekers make informed career decisions.
 
-Choosing a suitable career requires an understanding of individual interests, academic qualifications, skills, and professional opportunities. Similarly, preparing for employment involves identifying skill gaps, improving professional profiles, and understanding industry requirements.
+Choosing the right career can be challenging because individuals may not always know which career paths match their interests, abilities, educational backgrounds, and skills. NextHorizon addresses this challenge by providing personalized career assessments, AI-based recommendations, learning resources, profile analysis, job-readiness evaluation, and relevant job opportunities.
 
-NextHorizon brings these activities together through a single application that combines career assessment, AI-assisted recommendations, learning resources, resume and profile analysis, job readiness evaluation, and job discovery.
+The platform supports users at different educational stages, including students after 10th, 12th, and diploma, as well as individuals exploring career opportunities and employment.
 
-The platform supports different educational pathways, including after 10th, 12th, and diploma, while also providing career preparation tools for individuals exploring employment opportunities.
+By combining artificial intelligence, profile analysis, and external job-search services, NextHorizon aims to provide guidance throughout the career exploration and development process.
 
-By connecting career exploration with practical skill development and job preparation, NextHorizon aims to provide a structured approach to career planning and professional growth.
+## 2. Project Objectives
 
-## 2. Objectives
+The main objectives of NextHorizon are:
 
-- Provide career guidance based on educational background, interests, strengths, and skills.
-- Help students explore suitable academic and professional career pathways.
-- Generate AI-assisted career recommendations and personalized development roadmaps.
-- Suggest relevant learning resources for acquiring career-specific skills.
-- Analyse resumes and professional profiles to identify strengths and improvement areas.
-- Evaluate job readiness by comparing user profiles against specific job descriptions.
-- Identify skill gaps and recommend suitable learning activities and projects.
-- Retrieve relevant employment opportunities through external job search services.
-- Provide a common platform for career exploration, professional development, and job discovery.
+- To help students identify suitable career paths based on their interests, skills, and educational qualifications.
+- To provide personalized career recommendations using AI-based analysis.
+- To guide users in identifying the skills and qualifications required for their desired careers.
+- To recommend relevant learning resources for continuous skill development.
+- To analyze resumes, LinkedIn profile information, and public GitHub profiles.
+- To evaluate job readiness by comparing user profiles with specific job requirements.
+- To provide relevant job opportunities based on user skills, career interests, and location.
+- To create a centralized platform for career exploration, learning, and professional development.
 
 ## 3. Key Features
 
 ### 3.1 Career Assessment
 
-Provides an adaptive assessment experience based on the user's educational background.
+The career assessment module helps users explore suitable career options based on their educational background and personal preferences.
 
-- Supports students after 10th, 12th, and diploma education.
-- Considers academic streams, interests, strengths, skills, and career preferences.
-- Processes assessment responses to identify suitable career directions.
-- Generates personalized career recommendations based on the collected information.
+- Provides assessment paths based on educational levels, including after 10th, 12th, and diploma.
+- Evaluates interests, skills, strengths, and career preferences.
+- Uses assessment responses to generate personalized career suggestions.
+- Helps users understand possible career directions based on their responses.
 
 ### 3.2 AI-Based Career Recommendations
 
-Uses AI integrations to analyse assessment information and generate career-related guidance.
+The platform uses AI services to analyze assessment responses and generate personalized career recommendations.
 
-- Recommends career options based on assessment responses.
-- Provides career match percentages.
-- Explains educational qualifications and skills required for suggested careers.
-- Generates short-term, medium-term, and long-term career development roadmaps.
-- Helps users understand the preparation required for different career paths.
+- Suggests career options based on assessment results.
+- Provides career match percentages to help users compare recommendations.
+- Displays relevant educational qualifications and skills required for different careers.
+- Provides short-term, medium-term, and long-term career roadmaps.
+- Helps users understand the steps involved in pursuing a selected career.
 
 ### 3.3 Learning Resources
 
-Suggests learning materials based on career assessment information and selected career interests.
+The learning resources module supports users in developing the skills required for their selected career paths.
 
-- Accepts career assessment reports for resource recommendations.
-- Suggests courses, books, educational videos, documentation, notes, and practical projects.
-- Identifies learning opportunities relevant to selected career paths.
-- Connects career recommendations with practical skill development.
+- Accepts career assessment reports as input.
+- Recommends relevant learning materials based on career interests and requirements.
+- Provides suggestions for courses, books, videos, documentation, notes, and practical projects.
+- Helps users identify learning opportunities for improving their knowledge and skills.
 
 ### 3.4 Profile Analysis
 
-Evaluates professional information to help users improve their resumes and online profiles.
+This module evaluates a user's professional profile and identifies areas that can be improved.
 
-- Supports resume analysis against a target job role.
-- Provides an ATS-style score, strengths, skill gaps, and improvement suggestions.
-- Supports LinkedIn profile text analysis.
-- Supports public GitHub profile analysis using the GitHub REST API.
-- Helps users understand how effectively their professional profiles represent their qualifications and skills.
+**Resume Analysis**
+- Analyzes uploaded resumes.
+- Generates an ATS-style score.
+- Identifies strengths and missing skills.
+- Provides suggestions to improve resume content and relevance to a target role.
+
+**LinkedIn Profile Analysis**
+- Analyzes user-provided LinkedIn profile information.
+- Provides suggestions for improving professional profile content.
+
+**GitHub Profile Analysis**
+- Uses public GitHub profile information.
+- Helps evaluate development activity and project-related information.
 
 ### 3.5 Job Readiness Analysis
 
-Evaluates an individual's suitability for a specific job description.
+The job readiness module helps users understand how well their current profile matches a specific job opportunity.
 
-- Analyses resume information against job requirements.
-- Identifies matching skills and missing requirements.
-- Provides a job readiness score.
-- Suggests improvements to address identified skill gaps.
-- Recommends relevant learning resources and practice projects.
-- Generates interview preparation questions related to the target job role.
+- Compares the user's resume and skills with a provided job description.
+- Identifies matching and missing skills.
+- Generates a job-readiness score.
+- Highlights areas that require improvement.
+- Suggests relevant projects, learning resources, and skills.
+- Provides interview preparation questions related to the target role.
 
 ### 3.6 Job Recommendations
 
-Helps users discover employment opportunities based on their skills and career interests.
+The job recommendation module helps users discover relevant employment opportunities.
 
-- Extracts relevant skills from resume content.
+- Extracts relevant skills from uploaded resumes.
 - Uses the Adzuna Job Search API to retrieve job listings.
-- Supports searches based on location and career field.
-- Helps users explore employment opportunities relevant to their professional profiles.
+- Supports job searches based on location and career field.
+- Displays job opportunities relevant to the user's profile and interests.
 
 ### 3.7 User Account Management
 
-Provides account registration, authentication, and session management.
+The platform provides account management functionality for registered users.
 
-- Phone-based user registration and login.
-- Session-based authentication using Java Servlets.
-- Logout functionality.
-- PBKDF2 password hashing for secure password storage.
+- Supports registration and login using phone-based user information.
+- Uses session-based authentication.
+- Provides logout functionality.
+- Uses PBKDF2 password hashing to protect stored passwords.
 
 ### 3.8 Feedback Management
 
-Allows users to share their experience and suggestions.
+The feedback module allows users to share their experience and suggestions.
 
 - Provides a feedback submission interface.
-- Processes submitted feedback through the backend.
-- Stores feedback information in the MySQL database.
-
----
+- Stores submitted feedback in the MySQL database.
+- Helps collect user suggestions for future improvements.
 
 ## 4. Technology Stack
 
-| Category | Technologies |
+NextHorizon uses a combination of web technologies, Java-based backend development, database connectivity, AI services, and Android development.
+
+| Component | Technologies |
 |---|---|
 | Frontend | HTML5, CSS3, JavaScript |
 | Backend | Java, JSP, Java Servlets |
-| Server | Apache Tomcat 9 |
+| Web Server | Apache Tomcat 9 |
 | Database | MySQL |
 | Database Connectivity | JDBC |
 | AI Integration | Google Gemini, OpenRouter |
 | Job Search | Adzuna Job Search API |
-| Profile Integration | GitHub REST API |
+| Profile Analysis | GitHub REST API |
 | Document Processing | PDF.js, Tesseract.js |
-| Android | Android Studio, Java, WebView |
+| Android Application | Android Studio, Java, Android WebView |
 
 ### Technology Overview
 
-- **HTML, CSS, JavaScript:** Build the application interface, layouts, forms, and interactive functionality.
-- **Java, JSP, and Servlets:** Handle backend processing, business logic, dynamic pages, and application requests.
+- **HTML, CSS, and JavaScript:** Used to develop the user interface and interactive frontend components.
+- **Java, JSP, and Servlets:** Handle server-side processing, application logic, and user requests.
 - **Apache Tomcat:** Hosts and executes the Java web application.
-- **MySQL and JDBC:** Provide relational data storage and database communication.
-- **Google Gemini and OpenRouter:** Support AI-assisted career recommendations and analysis features.
-- **Adzuna API:** Retrieves external job opportunities.
-- **GitHub REST API:** Provides access to publicly available GitHub profile information.
-- **PDF.js and Tesseract.js:** Support PDF processing and text extraction from supported image-based content.
-- **Android WebView:** Provides mobile access to the existing web application.
+- **MySQL:** Stores user information, assessment data, and feedback.
+- **JDBC:** Establishes communication between the Java application and the MySQL database.
+- **Google Gemini and OpenRouter:** Support AI-based analysis and career guidance features.
+- **Adzuna API:** Provides access to job-search information.
+- **GitHub REST API:** Retrieves public GitHub profile information.
+- **PDF.js and Tesseract.js:** Support document and resume processing.
+- **Android WebView:** Provides an Android interface for accessing the existing web application.
 
 ## 5. Application Architecture
 
-NextHorizon follows a web-based client-server architecture. The frontend communicates with the Java backend, which coordinates database operations, application processing, and external service integrations.
+NextHorizon follows a client-server architecture in which the frontend communicates with Java-based backend components, which interact with the database and external services.
 
-The architecture consists of the following components:
+### Main Architecture Components
 
-1. **Presentation Layer:** HTML, CSS, JavaScript, and JSP provide the user interface and display application information.
-2. **Application Layer:** Java Servlets and supporting classes process requests, manage sessions, and implement application functionality.
-3. **Database Layer:** MySQL stores user account information, assessment-related information, and feedback.
-4. **AI Integration Layer:** Google Gemini and OpenRouter support AI-assisted recommendations and analysis.
-5. **External Integration Layer:** Adzuna and GitHub APIs provide job listing and public profile information.
-6. **Android Layer:** A Java-based Android WebView application provides access to the existing Tomcat-hosted web platform.
+1. **Presentation Layer:** Provides the user interface through HTML, CSS, JavaScript, and JSP pages.
+2. **Application Layer:** Java Servlets process incoming requests and manage application functionality.
+3. **Database Layer:** MySQL stores user accounts, assessment information, and feedback.
+4. **AI Integration Layer:** Connects with Google Gemini and OpenRouter for AI-based career analysis and recommendations.
+5. **External API Layer:** Integrates with Adzuna and GitHub REST API services.
+6. **Android Layer:** Uses Android WebView to access the web application through an Android application.
 
-## 6. Database
+### Application Workflow
 
-The application uses MySQL as its relational database management system.
+1. The user accesses NextHorizon through the web interface or Android application.
+2. The user registers or logs in to access the platform.
+3. The user selects a career assessment or another available feature.
+4. The frontend sends the required information to the Java backend.
+5. Servlets process the request and communicate with the database or external services as required.
+6. AI services analyze relevant information and generate recommendations where applicable.
+7. The processed results are displayed to the user.
+
+## 6. Database Design
+
+NextHorizon uses **MySQL** as its database management system.
 
 **Database Name:** `careerdb`
 
-### Main Database Tables
+The main database tables include:
 
 | Table | Description |
 |---|---|
-| `users` | Stores user account and authentication-related information. |
-| `assessments` | Stores career assessment information and results. |
-| `feedback` | Stores feedback submitted by application users. |
+| `users` | Stores registered user account information. |
+| `assessments` | Stores career assessment-related information. |
+| `feedback` | Stores feedback submitted by users. |
 
-JDBC is used to establish communication between the Java backend and the MySQL database.
+JDBC is used to connect the Java backend with the MySQL database and perform database operations.
 
 ## 7. Project Structure
 
-The repository contains the web application source code, Java backend, database scripts, configuration templates, supporting libraries, and Android application.
+The project is organized into frontend resources, Java backend components, database scripts, and Android application files.
 
-The main components include:
+```text
+AICareerGuide/
+│
+├── Android/                 # Android WebView application
+│
+├── WEB-INF/
+│   ├── classes/             # Compiled Java classes
+│   └── lib/                 # Required Java libraries
+│
+├── sql/                     # Database scripts
+│
+├── screenshots/             # Application screenshots
+│
+├── *.jsp                    # JSP pages
+├── *.html                   # HTML pages
+├── *.css                    # Stylesheets
+├── *.js                     # JavaScript files
+│
+└── README.md                # Project documentation
+```
 
-- **Web Application:** JSP pages, HTML, CSS, and JavaScript resources.
-- **Backend:** Java Servlets and supporting application classes.
-- **Database:** SQL scripts and database-related resources.
-- **Configuration:** Sample configuration files for external service settings.
-- **Libraries:** Supporting dependencies required by the application.
-- **Android Application:** Android Studio project containing the WebView-based mobile application.
+*Note: This is a high-level representation of the main project components. Additional files and resources are included in the repository.*
 
 ## 8. Getting Started
 
-### Prerequisites
+Follow the instructions below to set up and run the NextHorizon web application locally.
+
+### 8.1 Prerequisites
+
+Install the following software and dependencies:
 
 - JDK 21
 - Apache Tomcat 9
 - MySQL Server
 - MySQL Connector/J
-- Android Studio (for Android development)
+- A Java IDE such as IntelliJ IDEA, Eclipse, or NetBeans
+- Android Studio (optional, for the Android application)
 
-### Installation and Setup
+### 8.2 Clone the Repository
 
-**1. Clone the repository**
+Open a terminal and execute:
 
 ```bash
 git clone https://github.com/Srushti-Jadhav2115/AICareerGuide.git
 ```
 
-**2. Configure the database**
+Navigate to the downloaded project directory.
 
-- Start MySQL Server.
-- Create a database named `careerdb`.
-- Execute the relevant SQL scripts provided in the repository.
+```bash
+cd AICareerGuide
+```
 
-**3. Configure API settings**
+### 8.3 Configure the Database
 
-Use the supplied sample configuration files to configure the required external API credentials, including the relevant AI and job search services.
+1. Start your MySQL server.
+2. Open MySQL Workbench or phpMyAdmin.
+3. Create the database named `careerdb`.
+4. Execute the SQL scripts provided in the project repository.
+5. Configure the database connection details in the application.
 
-Keep actual API credentials and private configuration files out of the public repository.
+Ensure that the database name, username, password, and connection settings match your local MySQL configuration.
 
-**4. Configure database connectivity**
+### 8.4 Configure API Credentials
 
-Add MySQL Connector/J to the application's library folder and verify the database connection settings.
+Some features require external API services.
 
-**5. Compile the Java source files**
+Configure the required API credentials for:
 
-Compile the Java source files and place the generated class files in the appropriate `WEB-INF/classes` directory, ensuring the required dependencies are available.
+- Google Gemini
+- OpenRouter
+- Adzuna
 
-**6. Deploy the application**
+Use the provided sample configuration files as a reference wherever applicable.
 
-Copy the configured web application folder into the Apache Tomcat `webapps` directory.
+**Important:** Add your own API credentials locally. Never commit actual API keys, passwords, or private configuration files to a public repository.
 
-**7. Start the services**
+### 8.5 Configure MySQL Connector/J
 
-Start MySQL Server and Apache Tomcat.
+Download and configure MySQL Connector/J.
 
-**8. Open the application**
+Add the required JDBC driver JAR file to the application's `WEB-INF/lib` directory so that the Java backend can communicate with MySQL.
 
-Access NextHorizon through:
+### 8.6 Compile Java Source Files
+
+Compile the Java source files using JDK 21 and ensure that the generated `.class` files are placed in the appropriate package directories under:
+
+```text
+WEB-INF/classes/
+```
+
+Verify that all required Java classes and dependencies are available to the Tomcat application.
+
+### 8.7 Deploy the Application on Tomcat
+
+1. Configure Apache Tomcat 9.
+2. Place the web application directory inside Tomcat's `webapps` directory.
+3. Ensure the application files and compiled Java classes are in their correct locations.
+4. Start the MySQL server.
+5. Start the Apache Tomcat server.
+6. Open the application in a web browser.
+
+### 8.8 Access the Application
+
+Once the server is running, access NextHorizon using:
 
 ```text
 http://localhost:8080/B46-77/index.jsp
 ```
 
+Make sure the database and Tomcat server are running before accessing the application.
+
 ## 9. Android Application
 
-NextHorizon also includes an Android application developed using Android Studio and Java.
+NextHorizon also includes an Android application developed using **Android Studio, Java, and WebView**.
 
-The Android application uses WebView technology to load the existing NextHorizon web application hosted on Apache Tomcat.
+The Android application acts as a mobile interface for the existing web-based platform. It loads the web application through Android WebView instead of converting the existing JSP and Servlet backend into a separate Android backend.
 
-Rather than maintaining a separate backend, the Android application uses the existing Java Servlet backend, JSP pages, MySQL database, and external API integrations.
+### Android Application Details
 
-### Android Application Requirements
+- Developed using Android Studio and Java.
+- Uses Android WebView to display the existing web application.
+- Connects to the Java backend hosted on Apache Tomcat.
+- Uses the existing MySQL database through the web backend.
 
-- Android Studio and the Android project configuration.
-- A running Apache Tomcat server.
-- An active MySQL database.
-- Internet permission configured in the Android application.
-- Network connectivity between the Android device and the computer hosting the web application.
+### Running the Android Application
 
-For an Android emulator, the host computer can be accessed using `10.0.2.2` instead of `localhost`. For a physical Android device, the computer's accessible network IP address must be configured.
+The web server and MySQL database must be running and accessible before using the Android application.
 
-### Android App Screenshots
+**For Android Emulator:**
 
-The following screenshots demonstrate the Android application's interface.
+The emulator can access the host computer through:
 
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220310.png" width="220" alt="Android Screenshot 1"></td>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220357.png" width="220" alt="Android Screenshot 2"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220411.png" width="220" alt="Android Screenshot 3"></td>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220432.png" width="220" alt="Android Screenshot 4"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220456.png" width="220" alt="Android Screenshot 5"></td>
-    <td align="center"><img src="screenshots/Screenshot%202026-12-16%20220514.png" width="220" alt="Android Screenshot 6"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="screenshots/Screenshot%202026-12-16%20220529.png" width="220" alt="Android Screenshot 7"></td>
-  </tr>
-</table>
+```text
+http://10.0.2.2:8080/B46-77/index.jsp
+```
 
-## 10. Security and Privacy
+**For a Physical Android Device:**
 
-Security and responsible data handling are important considerations in NextHorizon.
+- Connect the phone and computer to the same network.
+- Use the computer's reachable local network IP address instead of `10.0.2.2`.
+- Ensure that Tomcat is accessible through the network and that firewall settings do not block the connection.
 
-The application incorporates the following measures:
+## 10. Application Screenshots
 
-- **Password Protection:** Uses PBKDF2 password hashing instead of storing passwords in plain text.
-- **Session Management:** Uses Java Servlet sessions to maintain authenticated user access and supports logout functionality.
-- **API Credential Protection:** Uses sample configuration files and excludes private credentials from public version control.
-- **Assessment Data Privacy:** Removes personal details from assessment information before sending relevant responses to external AI services.
+The following screenshots demonstrate the user interface and major sections of NextHorizon.
 
-API credentials, database passwords, and other sensitive configuration values should always be maintained securely.
+| Application Interface | Preview |
+|---|---|
+| Career Guidance Interface | ![Career Guidance](screenshots/Screenshot%202026-12-16%20220310.png) |
+| Career Assessment | ![Career Assessment](screenshots/Screenshot%202026-12-16%20220357.png) |
+| Career Recommendations | ![Career Recommendations](screenshots/Screenshot%202026-12-16%20220411.png) |
+| Learning Resources | ![Learning Resources](screenshots/Screenshot%202026-12-16%20220432.png) |
+| Profile Analysis | ![Profile Analysis](screenshots/Screenshot%202026-12-16%20220456.png) |
+| Job Readiness Analysis | ![Job Readiness](screenshots/Screenshot%202026-12-16%20220514.png) |
+| Job Recommendations | ![Job Recommendations](screenshots/Screenshot%202026-12-16%20220529.png) |
 
-## 11. Future Enhancements
+## 11. Security and Privacy
 
-Future development of NextHorizon aims to expand the platform into a broader career assessment, guidance, and professional development ecosystem.
+NextHorizon incorporates security practices to help protect user information.
 
-### 11.1 Professional Assessment Marketplace
+- **Password Protection:** Uses PBKDF2 password hashing rather than storing passwords as plain text.
+- **Session Management:** Uses session-based authentication to manage logged-in users.
+- **API Credential Protection:** Private API credentials and configuration files should remain outside the public repository.
+- **Sample Configuration Files:** Sample configuration files help developers configure the application without exposing actual credentials.
+- **Personal Information Protection:** Personal details are removed before assessment responses are sent to AI services.
 
-Introduce a marketplace offering aptitude, reasoning, personality, IQ, and career suitability assessments.
+Users should avoid sharing sensitive personal information unnecessarily when using external AI and third-party services.
 
-- Collaborate with professional assessment institutes, psychologists, and career counselling organizations.
-- Allow verified assessment providers to offer their tests through the platform.
-- Provide both free assessments and paid professional testing services.
-- Generate detailed reports covering individual strengths, interests, and abilities.
-- Introduce professional interpretation and counselling options for selected assessments.
+## 12. Future Enhancements
 
-### 11.2 Institutional Partnerships
+NextHorizon has the potential to evolve into a comprehensive career development platform. The following enhancements are planned for future versions:
 
-Expand NextHorizon to support schools, colleges, universities, and educational organizations.
+1. **Professional Assessments and Testing Marketplace**  
+   Integrate professional aptitude, reasoning, personality, and career-suitability assessments through partnerships with qualified institutes and assessment providers. Offer detailed reports and both free and paid assessment options.
 
-- Introduce dedicated institutional accounts and dashboards.
-- Provide career assessments to students through institutional partnerships.
-- Support bulk assessment access and institutional subscription plans.
-- Enable authorized counsellors to review student assessment reports.
-- Provide aggregated insights into student interests and career preferences.
+2. **Institutional Partnerships**  
+   Collaborate with schools, colleges, and universities to provide career assessment facilities, institution-level dashboards, and student progress insights.
 
-### 11.3 Professional Career Counselling
+3. **Professional Career Counselling**  
+   Connect students and job seekers with qualified career counsellors through appointment booking and personalized guidance services.
 
-Connect users with qualified career counsellors and subject experts.
+4. **Advanced Career Development and Progress Tracking**  
+   Introduce personal career goals, skill-development tracking, course and certification progress, and continuously updated career roadmaps based on user development.
 
-- Introduce online counselling appointments.
-- Support assessment-based professional guidance.
-- Allow users to book individual consultations.
-- Provide specialized guidance for academic decisions and career transitions.
+5. **Expanded Job and Recruitment Integration**  
+   Extend job recommendations with internship opportunities, employer partnerships, improved skill matching, and job application tracking.
 
-### 11.4 Career Development and Progress Tracking
+These enhancements aim to make NextHorizon a more comprehensive platform that supports users throughout their career exploration, learning, and professional development journey.
 
-Develop personalized career development dashboards.
+## 13. Contributors
 
-- Track acquired skills, completed courses, and practical projects.
-- Maintain individual learning and career development plans.
-- Set short-term and long-term career goals.
-- Update recommendations based on learning progress.
-
-### 11.5 Advanced AI-Based Recommendations
-
-Improve career and job matching capabilities.
-
-- Introduce advanced skill matching and synonym detection.
-- Improve recommendations using qualifications, interests, skills, and experience.
-- Provide alternative career suggestions based on transferable skills.
-- Enhance job readiness evaluation and career transition roadmaps.
-
-### 11.6 Advanced Job and Recruitment Platform
-
-Extend existing job discovery functionality.
-
-- Integrate additional job listing providers.
-- Introduce employer accounts and company profiles.
-- Allow organizations to publish job and internship opportunities.
-- Improve candidate-job matching.
-- Introduce job application tracking.
-
-### 11.7 Premium Services and Subscription Models
-
-Introduce flexible service packages to support the long-term development of the platform.
-
-- Premium career assessments and detailed analysis reports.
-- Paid professional assessments and counselling services.
-- Individual subscription plans.
-- Institutional subscription packages.
-- Partnerships with learning providers and assessment organizations.
-
-### 11.8 Accessibility and Platform Improvements
-
-- Introduce additional language support.
-- Improve the Android mobile experience.
-- Enhance application performance and reliability.
-- Improve external API error handling.
-- Strengthen data protection and privacy controls.
-
-These enhancements aim to make NextHorizon a comprehensive platform connecting learners, educational institutions, professional assessment providers, career counsellors, learning resources, and employment opportunities.
-
-## 12. Contributors
-
-NextHorizon is developed collaboratively by:
+This project was developed collaboratively by:
 
 - **Srushti Jadhav**
 - **Snehal Shewale**
 
+Both contributors worked together on the development and implementation of NextHorizon.
+
+## 14. Conclusion
+
+NextHorizon brings career assessment, AI-based career recommendations, learning resources, professional profile analysis, job-readiness evaluation, and job discovery together in one platform.
+
+The project aims to simplify career exploration and help students and job seekers make more informed decisions about their education, skills, and professional goals.
+
 ---
 
-<div align="center">
-
-### NextHorizon
-
-**Explore Careers. Build Skills. Shape Your Future.**
-
-*Supporting informed career decisions and professional growth.*
-
-</div>
+<p align="center">
+  <strong>NextHorizon – Explore Your Potential. Build Your Future.</strong>
+</p>
